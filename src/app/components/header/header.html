@@ -1,0 +1,14 @@
+<header>
+  <div class="score">
+    <span class="score-label">SCORE: </span>
+    <span class="score-value">{{ globalService.score() }}</span>
+  </div>
+
+  <div class="theme-switcher">
+    <select [value]="globalService.activeTheme().name" (change)="onThemeChange($any($event.target).value)">
+      @for (theme of globalService.themes(); track theme.name) {
+      <option [value]="theme.name">{{ theme.name }}</option>
+      }
+    </select>
+  </div>
+</header>

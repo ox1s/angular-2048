@@ -1,0 +1,15 @@
+<div>
+  <div class="field-setting">
+    <input type="range" min="4" max="10" [value]="size()" (change)="resetGame(+$any($event.target).value)" #slider>
+    <p>Size: {{ size() }}</p>
+  </div>
+
+  <div class="container">
+    <p [style.--board-size]="size()">
+      @for (item of array(); track $index) {
+      <app-tile [value]="item"></app-tile>
+      }
+    </p>
+  </div>
+
+</div>

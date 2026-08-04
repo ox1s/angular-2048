@@ -1,0 +1,14 @@
+div {
+  font-size: large;
+  color: var(--color-text);
+  width: calc(400px / var(--board-size));
+  height: calc(400px / var(--board-size));
+  text-align: center;
+  padding: 10px;
+  border: none;
+  display: flex;
+  border-radius: calc(80px / var(--board-size));
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.2s ease;
+}
