@@ -3,5 +3,5 @@
 small lab to learn angular
 
 life:
-angularpuzle.netlify.app
+[click](angularpuzle.netlify.app)
 
